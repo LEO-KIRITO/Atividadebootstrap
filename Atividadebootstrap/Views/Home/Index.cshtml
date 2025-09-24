@@ -1,0 +1,170 @@
+﻿@{
+
+    ViewData["Title"] = "Home Page";
+
+}
+
+
+
+<!--
+
+    Parte 01
+
+-->
+
+<div class="container" style="background-color: #e9ecef; padding: 20px;" id="inicio">
+    <div class="row">
+        <div class="col-12 col-md-8">
+            <h1>O combustível para suas <br />melhores linhas de códigos.</h1>
+
+            <p>DevGrind é um café de grãos especiais, torrado artesanalmente para maximizar o foco e <br />a energia dos desenvolvedores e profissionais de tecnologia </p>
+            <button class="btn btn-primary mt-3">Quero o meu</button>
+        </div>
+
+        <div id="carouselExample" class="carousel slide col-12 col-md-4">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="~/img/cafe-pacote.jpg" class="d-block w-100 img-fluid img-thumbnail" alt="..." width="350" height="250">
+                </div>
+                <div class="carousel-item ">
+                    <img src="~/img/imagem04.jpg" class="d-block w-100 img-fluid img-thumbnail" alt="..." width="350" height="250">
+                </div>
+                <div class="carousel-item ">
+                    <img src="~/img/imagem05.jpg" class="d-block w-100 img-fluid img-thumbnail" alt="..." width="350" height="250">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+</div>
+
+<br />
+
+<!--
+
+    Parte 02
+
+-->
+
+<div class="container text-center" id="diferenciais">
+
+    <h3 class="mt-4">Por que escolher o café DevGrind?</h3>
+    <div class="row">
+        <div class="col-4">
+            <h4>🚀 Máximo foco</h4>
+            Grãos com perfil de torra que potencializa a cafeína de forma estável sem picos de ansiedade.
+        </div>
+
+        <div class="col-4">
+            <h4>🌱 Origem Sustentável</h4>
+            Trabalhamos com pequenos que utilizam práticas agrícolas sustentáveis e de comécio justo.
+        </div>
+        <div class="col-4">
+            <h4>🚚 Entrega rápida</h4>
+            Receba seu café recém-torrado na porta da sua casa ou escritório, sem complicações.
+        </div>
+    </div>
+    <br>
+<!--
+
+    Parte 03
+
+-->
+
+    <section id="planos" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Nossos Planos de Assinatura</h2>
+
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100 shadow-sm plano-card">
+                        <div class="card-header bg-white text-center fw-bold">Plano Dev Jr.</div>
+                        <div class="card-body text-center">
+                            <h3 class="card-title mb-2">R$ 49,90<small class="text-muted fs-6">/mês</small></h3>
+                            <p class="card-text mb-1">250g de café especial por mês</p>
+                            <p class="card-text mb-1">Grãos moídos ou inteiros</p>
+                            <p class="card-text mb-3">Acesso à comunidade</p>
+                            <a href="#" class="btn btn-outline-primary">Assinar Agora</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100 shadow-sm border-primary plano-card destaque">
+                        <div class="card-header bg-white text-center fw-bold text-primary">Plano Pleno</div>
+                        <div class="card-body text-center">
+                            <h3 class="card-title mb-2 text-primary">R$ 89,90<small class="text-muted fs-6">/mês</small></h3>
+                            <p class="card-text mb-1">500g de café especial por mês</p>
+                            <p class="card-text mb-1">Dois perfis de torra diferentes</p>
+                            <p class="card-text mb-3">Brindes exclusivos e acesso à comunidade</p>
+                            <a href="#" class="btn btn-primary">Assinar Agora</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100 shadow-sm plano-card">
+                        <div class="card-header bg-white text-center fw-bold">Plano Sênior</div>
+                        <div class="card-body text-center">
+                            <h3 class="card-title mb-2">R$ 129,90<small class="text-muted fs-6">/mês</small></h3>
+                            <p class="card-text mb-1">1kg de café especial por mês</p>
+                            <p class="card-text mb-1">Acesso a micro-lotes raros</p>
+                            <p class="card-text mb-3">Suporte prioritário e todos os benefícios anteriores</p>
+                            <a href="#" class="btn btn-outline-primary">Assinar Agora</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <div class="container" style="background-color: #e9ecef; padding: 20px; text-align:center">
+        <h2 id="contato">Ficou com alguma dúvida?</h2>
+        <p>Nossa equipe está pronta para te ajudar.</p>
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exemploModal"> Abrir formulário de contato </button>
+    </div>
+        <div class="modal fade" id="exemploModal" tabindex="-1" aria-labelledby="exemploModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exemploModalLabel">Título do Modal</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <form>
+                            <div class="mb-3">
+                                <label for="nome" class="form-label">Seu Nome</label>
+                                <input type="text" class="form-control" id="nome">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Seu E-mail</label>
+                                <input type="email" class="form-control" id="email">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="mensagem" class="form-label">Mensagem</label>
+                                <textarea class="form-control" id="mensagem" rows="3"></textarea>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-" data-bs-dismiss="modal">Fechar</button>
+                        <button type="button" class="btn btn-primary">Salvar Mudanças</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
